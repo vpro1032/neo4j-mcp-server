@@ -249,7 +249,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 ## Support This Project
 
-If you find this MSSQL MCP Server useful for your projects, please consider supporting its development!
+If you find this Neo4j MCP Server useful for your projects, please consider supporting its development!
 
 ### ☕ Become a Patron
 
@@ -274,7 +274,7 @@ Patrons get access to:
 ### Other Ways to Support
 
 - ⭐ **Star this repository** on GitHub
-- 🐛 **Report bugs** and request features via [GitHub Issues](https://github.com/vpro1032/mssql-mcp-server/issues)
+- 🐛 **Report bugs** and request features via [GitHub Issues](https://github.com/vpro1032/neo4j-mcp-server/issues)
 - 📖 **Improve documentation** by submitting pull requests
 - 💬 **Spread the word** - Share with colleagues and on social media
 
